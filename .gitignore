@@ -1,0 +1,16 @@
+# JDK downloaded locally
+jdk21.tar.gz
+~/jdk-21.0.2/
+
+# Decompiler tool
+cfr.jar
+
+# Decompiled source (tự generate lại bằng cfr.jar)
+cochannhan/
+
+# Original mod bytecode (file gốc, không commit binary lớn)
+mod_source/
+
+# OS
+.DS_Store
+Thumbs.db
